@@ -1,125 +1,493 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sparsh Shivhare | Portfolio</title>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-<title>Sparsh Shivhare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-<link rel="stylesheet" href="style.css">
-
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-<div class="bg"></div>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">Sparsh<span>.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#tech-stack">Tech Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
-<div class="container">
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-code"></i> Open Source Enthusiast
+                </div>
+                <h1 class="hero-title">
+                    Hi there, I'm <span>Sparsh Shivhare</span>
+                </h1>
+                <div class="hero-roles">
+                    <span class="role">Python Developer</span>
+                    <span class="role-divider">•</span>
+                    <span class="role">Java & JavaScript Developer</span>
+                    <span class="role-divider">•</span>
+                    <span class="role">Full Stack Developer</span>
+                </div>
+                <p class="hero-description">
+                    Building web & mobile apps that solve real problems.
+                    Always learning something new & improving every day.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-rocket"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/SparshShivhare" target="_blank" class="social-link">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/sparsh-shivhare" target="_blank" class="social-link">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://t.me/sparsh_shivhare" target="_blank" class="social-link">
+                        <i class="fa-brands fa-telegram"></i>
+                    </a>
+                    <a href="mailto:sparshshivhare@gmail.com" class="social-link">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-placeholder">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                    <div class="floating-icon icon-1">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <div class="floating-icon icon-2">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <div class="floating-icon icon-3">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <div class="floating-icon icon-4">
+                        <i class="fa-brands fa-golang"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shape">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
 
-<!-- LEFT -->
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-user"></i>
+                <h2>About Me</h2>
+                <p>Get to know me better</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-text">
+                        I'm a passionate developer who loves building web & mobile apps that solve real problems.
+                        I believe in writing clean, efficient code and continuously improving every day.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Open to open-source collaborations</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-question-circle"></i>
+                            <span>Ask me about Python, Java, JS, Go, Dart, React.js</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span>Fun fact: I love turning ideas into real applications</span>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Open Source Contributions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<div class="left">
+    <!-- ===== WHAT I DO / SERVICES SECTION ===== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-cogs"></i>
+                <h2>What I Do Well</h2>
+                <p>My expertise & services</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3>Python Development</h3>
+                    <p>Expert in Python scripting, automation, and backend development with clean, efficient code.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <h3>Java & Backend</h3>
+                    <p>Building robust backend systems with Java, Spring Boot, and enterprise-grade solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript & Frontend</h3>
+                    <p>Creating interactive frontend experiences with JavaScript, React.js, and modern frameworks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <h3>React.js Development</h3>
+                    <p>Building modern, responsive web applications using React.js and component-based architecture.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-dart"></i>
+                    </div>
+                    <h3>Dart & Flutter</h3>
+                    <p>Cross-platform mobile app development for Android & iOS using Flutter framework.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-golang"></i>
+                    </div>
+                    <h3>Go (Golang)</h3>
+                    <p>Fast & scalable backend services with Go, perfect for high-performance applications.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>REST APIs & Databases</h3>
+                    <p>Designing RESTful APIs with clean architecture and working with various databases.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<div class="profile">
+    <!-- ===== FEATURED PROJECTS SECTION ===== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-folder-open"></i>
+                <h2>Featured Projects</h2>
+                <p>Some of my best work</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Web Applications</h3>
+                    <p>Modern, responsive & full-stack web apps using React.js, Node.js, and more.</p>
+                    <div class="project-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Cross-platform mobile apps using Flutter (Dart) for Android & iOS.</p>
+                    <div class="project-tech">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Firebase</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3>Backend APIs</h3>
+                    <p>Scalable REST APIs using Python, Go (Golang) & Java with databases.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Go</span>
+                        <span>Java</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<img src="images/profile.png">
+    <!-- ===== TECH STACK SECTION ===== -->
+    <section class="section tech-stack" id="tech-stack">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-layer-group"></i>
+                <h2>Tech Stack</h2>
+                <p>Technologies I work with</p>
+            </div>
+            <div class="tech-container">
+                <!-- Languages -->
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <i class="fa-solid fa-code"></i> Languages
+                    </h3>
+                    <div class="tech-items">
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag java">Java</span>
+                        <span class="tech-tag javascript">JavaScript</span>
+                        <span class="tech-tag html">HTML</span>
+                        <span class="tech-tag css">CSS</span>
+                        <span class="tech-tag dart">Dart</span>
+                        <span class="tech-tag go">Go</span>
+                    </div>
+                </div>
 
-<h2>Sparsh Shivhare</h2>
+                <!-- Databases -->
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <i class="fa-solid fa-database"></i> Databases
+                    </h3>
+                    <div class="tech-items">
+                        <span class="tech-tag mysql">MySQL</span>
+                        <span class="tech-tag mongodb">MongoDB</span>
+                        <span class="tech-tag sqlite">SQLite</span>
+                    </div>
+                </div>
 
-<p>Full Stack Developer</p>
+                <!-- Frontend -->
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <i class="fa-solid fa-laptop-code"></i> Frontend
+                    </h3>
+                    <div class="tech-items">
+                        <span class="tech-tag react">React.js</span>
+                        <span class="tech-tag html5">HTML5</span>
+                        <span class="tech-tag css3">CSS3</span>
+                        <span class="tech-tag js">JavaScript</span>
+                    </div>
+                </div>
 
-</div>
+                <!-- Backend -->
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <i class="fa-solid fa-server"></i> Backend
+                    </h3>
+                    <div class="tech-items">
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag java">Java</span>
+                        <span class="tech-tag go">Go (Golang)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<div class="social">
+    <!-- ===== OPEN SOURCE SECTION ===== -->
+    <section class="section open-source" id="open-source">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-code-fork"></i>
+                <h2>Open Source</h2>
+                <p>Contributing to the community</p>
+            </div>
+            <div class="oss-grid">
+                <div class="oss-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <h3>Regular Contributor</h3>
+                    <p>Regularly contribute to open source projects and love building useful tools for the community.</p>
+                </div>
+                <div class="oss-card">
+                    <i class="fa-solid fa-people-arrows"></i>
+                    <h3>Collaboration</h3>
+                    <p>Open to issues, PRs, and collaborations. Believe in learning together & growing together.</p>
+                </div>
+                <div class="oss-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>Knowledge Sharing</h3>
+                    <p>Believe in sharing knowledge and helping others learn through open source contributions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<a href="#"><i class="fab fa-github"></i></a>
+    <!-- ===== GITHUB STATS SECTION ===== -->
+    <section class="section github-stats" id="github">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-brands fa-github"></i>
+                <h2>GitHub Stats</h2>
+                <p>My coding activity</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <h3>25</h3>
+                    <p>GitHub Streak</p>
+                    <span class="stat-label">Days</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h3>Top Languages</h3>
+                    <div class="lang-bars">
+                        <div class="lang-item">
+                            <span>Python</span>
+                            <div class="lang-bar">
+                                <div class="lang-progress" style="width: 42%; background: #3776AB;"></div>
+                            </div>
+                            <span class="lang-percent">42%</span>
+                        </div>
+                        <div class="lang-item">
+                            <span>JavaScript</span>
+                            <div class="lang-bar">
+                                <div class="lang-progress" style="width: 25%; background: #F7DF1E;"></div>
+                            </div>
+                            <span class="lang-percent">25%</span>
+                        </div>
+                        <div class="lang-item">
+                            <span>Java</span>
+                            <div class="lang-bar">
+                                <div class="lang-progress" style="width: 15%; background: #007396;"></div>
+                            </div>
+                            <span class="lang-percent">15%</span>
+                        </div>
+                        <div class="lang-item">
+                            <span>Dart</span>
+                            <div class="lang-bar">
+                                <div class="lang-progress" style="width: 10%; background: #00B4AB;"></div>
+                            </div>
+                            <span class="lang-percent">10%</span>
+                        </div>
+                        <div class="lang-item">
+                            <span>Go</span>
+                            <div class="lang-bar">
+                                <div class="lang-progress" style="width: 8%; background: #00ADD8;"></div>
+                            </div>
+                            <span class="lang-percent">8%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<a href="#"><i class="fab fa-telegram"></i></a>
+    <!-- ===== CONTACT / CONNECT SECTION ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <i class="fa-solid fa-address-book"></i>
+                <h2>Connect With Me</h2>
+                <p>Let's build something amazing together!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-brands fa-telegram"></i>
+                    </div>
+                    <h3>Telegram</h3>
+                    <a href="https://t.me/sparsh_shivhare" target="_blank">@sparsh_shivhare</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/SparshShivhare" target="_blank">SparshShivhare</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <a href="mailto:sparshshivhare@gmail.com">sparshshivhare@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://linkedin.com/in/sparsh-shivhare" target="_blank">in/sparsh-shivhare</a>
+                </div>
+            </div>
+            <div class="contact-cta">
+                <h3>Let's Build Something Amazing Together! 🚀</h3>
+                <p>If you have an idea or a project, let's connect and build something great!</p>
+            </div>
+        </div>
+    </section>
 
-<a href="#"><i class="fab fa-linkedin"></i></a>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 <span>Sparsh Shivhare</span>. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/SparshShivhare" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/sparsh-shivhare" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://t.me/sparsh_shivhare" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                <a href="mailto:sparshshivhare@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
 
-<a href="#"><i class="fab fa-instagram"></i></a>
-
-</div>
-
-<div class="contact">
-
-<div>
-
-<i class="fa-solid fa-location-dot"></i>
-
-<span>India 🇮🇳</span>
-
-</div>
-
-<div>
-
-<i class="fa-solid fa-envelope"></i>
-
-<span>your@email.com</span>
-
-</div>
-
-<div>
-
-<i class="fab fa-github"></i>
-
-<span>github.com/Sparsh</span>
-
-</div>
-
-</div>
-
-</div>
-
-<!-- RIGHT -->
-
-<div class="right">
-
-<div class="hero">
-
-<h1>
-
-Hi There,
-
-I'm
-
-<span>Sparsh Shivhare</span>
-
-👋
-
-</h1>
-
-<div class="typing">
-
-<span id="typing"></span>
-
-</div>
-
-<p>
-
-🚀 Full Stack Developer |
-
-Python •
-
-Java •
-
-JavaScript •
-
-Go •
-
-Dart •
-
-React.js
-
-</p>
-
-</div>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
